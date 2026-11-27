@@ -1,0 +1,6 @@
+{
+  "name": "JetBot 3D - Robot Simulation & AI Mission Arena",
+  "description": "Interactive 3D NVIDIA JetBot robot simulation, obstacle arena game, and high-reasoning Gemini AI autonomous navigation planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
